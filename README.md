@@ -226,9 +226,3 @@ Retail-Customer-Churn-Analysis/
 
 ---
 
-## Contact
-
-- **Your Name**: Sanjay Krishna MV  
-- **GitHub**: https://github.com/SANJAY-KRISHNA-MV  
-- **LinkedIn**: https://www.linkedin.com/in/sanjay-krishna-mv/
-- **Email**: sanjaymvkrishna@gmail.com
